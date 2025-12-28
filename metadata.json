@@ -1,0 +1,8 @@
+{
+  "name": "GraTech Nexus: The Sovereign AI Superplatform",
+  "description": "A high-performance AI operating system with a Tri-Lobe Neural Mesh architecture, featuring real-time multimodal intelligence, localized memory, and a sovereign control terminal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
